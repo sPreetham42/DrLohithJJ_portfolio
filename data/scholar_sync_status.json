@@ -2,17 +2,17 @@
   "status": "success",
   "target": "d1",
   "source": "openalex",
-  "startedAt": "2026-12-06T07:57:30.149364+00:00",
-  "completedAt": "2026-12-06T07:57:31.415848+00:00",
-  "durationMs": 1266,
-  "citations": 1392,
+  "startedAt": "2026-12-07T08:44:26.953944+00:00",
+  "completedAt": "2026-12-07T08:44:28.219583+00:00",
+  "durationMs": 1265,
+  "citations": 1399,
   "hIndex": 9,
   "i10Index": 8,
   "persisted": true,
   "persistenceStatus": "VERIFIED",
-  "syncRunId": "scholar-sync-1796543851-89df5063",
+  "syncRunId": "scholar-sync-1796633068-2065866b",
   "idempotencyResult": "applied",
   "error": null,
   "isDryRun": false,
-  "lastSyncDate": "2026-12-06T07:57:31.415848+00:00"
+  "lastSyncDate": "2026-12-07T08:44:28.219583+00:00"
 }
